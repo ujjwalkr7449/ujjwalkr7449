@@ -2,7 +2,7 @@
   <img align="left" src="https://avatars.githubusercontent.com/u/111566155?v=4" width="145" height="145" alt="Ujjwal Kumar profile picture" />
 </p>
 
-# Ujjwal Kumar
+<h3><strong>Ujjwal Kumar</strong></h3>
 
 ### Full Stack Developer & AI Engineer
 
