@@ -1,14 +1,20 @@
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/111566155?v=4" width="150" height="150" alt="Ujjwal Kumar profile picture" />
-</p>
-
-<h1 align="center">Ujjwal Kumar</h1>
-
-<h3 align="center">Full Stack Developer | AI Engineer</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=111111&center=true&vCenter=true&width=700&lines=Full+Stack+Software+Developer;Building+AI+Powered+Applications;Working+with+LLMs+%26+RAG;Engineering+Practical+Software+Solutions" alt="Animated developer introduction" />
-</p>
+<table>
+  <tr>
+    <td width="180" align="left" valign="middle">
+      <img src="https://avatars.githubusercontent.com/u/111566155?v=4" width="145" height="145" alt="Ujjwal Kumar profile picture" />
+    </td>
+    <td align="left" valign="middle">
+      <h1>Ujjwal Kumar</h1>
+      <h3>Full Stack Developer | AI Engineer</h3>
+      <p>I build web applications and LLM-powered features with React, FastAPI and Python.</p>
+      <p>
+        <a href="https://github.com/ujjwalkr7449">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/ujjwalllkumar/">LinkedIn</a> ·
+        <a href="mailto:ujjwalkr7449@gmail.com">Email</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <b>I build web applications and LLM-powered features with React, FastAPI and Python.</b>
