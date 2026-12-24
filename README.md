@@ -141,7 +141,7 @@ I value readable code, modular design, maintainability, thoughtful problem-solvi
 ## GitHub Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ujjwalkr7449/ujjwalkr7449/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution activity with a dark background and green contribution snake" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjwalkr7449&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=16a34a&amp;point=22c55e&amp;area=true&amp;area_color=14532d&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="GitHub contribution consistency graph with dark background and green activity" width="100%" />
 </p>
 
 ---
