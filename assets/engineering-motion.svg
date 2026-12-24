@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190">
-  <rect width="1000" height="190" rx="14" fill="#ffffff"/>
-  <g stroke="#111111" stroke-width="1" opacity=".10">
+  <rect width="1000" height="190" rx="14" fill="#0D1117"/>
+  <g stroke="#30363D" stroke-width="1" opacity=".10">
     <path d="M28 145H972M28 42H972"/>
     <path d="M170 20V170M500 20V170M830 20V170"/>
   </g>
   <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
-    <text x="500" y="72" font-size="13" font-weight="700" letter-spacing="4" fill="#6B7280">BUILDING SOFTWARE. ENGINEERING INTELLIGENCE.</text>
-    <text x="500" y="119" font-size="34" font-weight="800" letter-spacing="1.5" fill="#111111">AI ENGINEER</text>
-    <text x="500" y="153" font-size="25" font-weight="700" letter-spacing="1" fill="#DC2626">SOFTWARE DEVELOPER</text>
+    <text x="500" y="72" font-size="13" font-weight="700" letter-spacing="4" fill="#8B949E">BUILDING SOFTWARE. ENGINEERING INTELLIGENCE.</text>
+    <text x="500" y="119" font-size="34" font-weight="800" letter-spacing="1.5" fill="#F0F6FC">AI ENGINEER</text>
+    <text x="500" y="153" font-size="25" font-weight="700" letter-spacing="1" fill="#16A34A">SOFTWARE DEVELOPER</text>
   </g>
-  <g fill="#DC2626">
+  <g fill="#16A34A">
     <circle cx="105" cy="82" r="5"><animate attributeName="cy" values="82;66;82" dur="3.6s" repeatCount="indefinite"/></circle>
     <circle cx="895" cy="118" r="5"><animate attributeName="cy" values="118;101;118" dur="4.1s" repeatCount="indefinite"/></circle>
     <circle cx="250" cy="155" r="3.5"><animate attributeName="cy" values="155;142;155" dur="3.2s" repeatCount="indefinite"/></circle>
     <circle cx="750" cy="55" r="3.5"><animate attributeName="cy" values="55;69;55" dur="3.9s" repeatCount="indefinite"/></circle>
   </g>
-  <g fill="none" stroke="#DC2626" stroke-width="1.6" opacity=".8">
+  <g fill="none" stroke="#16A34A" stroke-width="1.6" opacity=".8">
     <path d="M105 82L170 42L250 155M895 118L830 42L750 55" stroke-dasharray="4 6">
       <animate attributeName="stroke-dashoffset" values="0;-40" dur="5s" repeatCount="indefinite"/>
     </path>
@@ -32,8 +32,8 @@
       <animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="4.5s" repeatCount="indefinite"/>
     </path>
   </g>
-  <rect x="365" y="169" width="270" height="3" rx="2" fill="#E5E7EB"/>
-  <rect x="365" y="169" width="270" height="3" rx="2" fill="#DC2626">
+  <rect x="365" y="169" width="270" height="3" rx="2" fill="#21262D"/>
+  <rect x="365" y="169" width="270" height="3" rx="2" fill="#16A34A">
     <animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/>
   </rect>
 </svg>
