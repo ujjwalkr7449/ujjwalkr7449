@@ -22,6 +22,14 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/ujjwalkr7449/ujjwalkr7449/main/assets/engineering-motion.svg" alt="Subtle floating monochrome software engineering animation" width="100%" />
+</p>
+
+<p align="center">
+  <sub>DESIGN · ENGINEER · INTEGRATE · SHIP</sub>
+</p>
+
+<p align="center">
   <a href="#projects">Projects</a> ·
   <a href="#experience">Experience</a> ·
   <a href="#technical-skills">Skills</a> ·
