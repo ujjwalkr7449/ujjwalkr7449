@@ -1,8 +1,5 @@
 <table>
-  <tr>
-    <td width="180" align="left" valign="middle">
-      <img src="https://avatars.githubusercontent.com/u/111566155?v=4" width="145" height="145" alt="Ujjwal Kumar profile picture" />
-    </td>
+ 
     <td align="left" valign="middle">
       <h1>Ujjwal Kumar</h1>
       <h3>Full Stack Developer &amp; AI Engineer</h3>
