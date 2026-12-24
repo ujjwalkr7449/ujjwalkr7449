@@ -141,7 +141,7 @@ I value readable code, modular design, maintainability, thoughtful problem-solvi
 ## GitHub Contribution Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ujjwalkr7449&amp;theme=github_dark" alt="GitHub daily contribution calendar and activity summary for Ujjwal Kumar" width="100%" />
+  <img src="https://ghchart.xqsit94.in/dark:16a34a/ujjwalkr7449" alt="GitHub contribution calendar showing daily contributions by week and month in green on a dark background" width="100%" />
 </p>
 
 ---
