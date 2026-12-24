@@ -1,78 +1,241 @@
-# Hi 👋, I'm Ujjwal Kumar
+# Ujjwal Kumar
+
+### Full Stack Developer | AI Engineer
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=AI+%26+GenAI+Engineer;Building+Real+World+AI+Projects;FastAPI+%7C+React+%7C+LLMs;Goal:+15%2B+LPA&center=true&width=500&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=111111&center=true&vCenter=true&width=700&lines=Full+Stack+Software+Developer;Building+AI+Powered+Applications;Working+with+LLMs+%26+RAG;Engineering+Practical+Software+Solutions" />
+</p>
+
+<p align="center">
+  <b>Building reliable software and intelligent AI-powered applications.</b>
+</p>
+
+<p align="center">
+  <a href="#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#experience">Experience</a> &nbsp;·&nbsp;
+  <a href="#technical-skills">Skills</a> &nbsp;·&nbsp;
+  <a href="#contact">Contact</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ujjwalkr7449">
+    <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ujjwalllkumar/">
+    <img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ujjwalkr7449@gmail.com">
+    <img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-## 🚀 About Me
-- 🎯 Aspiring AI Engineer  
-- 🤖 Building GenAI & Automation Projects  
-- 💡 Love solving real-world problems using AI  
-- 🚀 Currently working on AI Email Automation System  
+## About Me
+
+I'm a Computer Science engineering professional (B.Tech CSE, 2026), currently working at **tnpLab**.
+
+I focus on developing full-stack applications and integrating Generative AI into practical software solutions.
+
+My engineering approach:
+
+- Understand the problem before writing code.
+- Design modular and maintainable solutions.
+- Build reliable backend and frontend systems.
+- Integrate AI where it creates real value.
+- Test, improve and continuously learn.
 
 ---
 
-## 🧠 Tech Stack
+## Projects
 
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+Selected software development and AI engineering projects.
 
-### ⚙️ Frameworks & Tools
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+### 01. AI PDF Chatbot — RAG Document Assistant
 
-### 🤖 AI / ML
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-blue?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-purple?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-orange?style=for-the-badge)
+<!-- Replace with your actual project screenshot -->
+<!-- ![AI PDF Chatbot](screenshots/pdf-chatbot.png) -->
 
----
+An AI-powered document assistant that allows users to ask questions about PDF documents.
 
-## 🚀 Projects
+**Problem:** Extracting relevant information from lengthy documents can be time-consuming.
 
-### 🔹 AI Email Automation System
-- Classifies emails (Complaint, Payment, Query)
-- Generates AI replies using LLM
-- Built with Python + Groq API
+**Solution:** Developed a document-based question-answering application using Retrieval-Augmented Generation.
 
-### 🔹 PDF AI Chatbot
-- Ask questions from PDF documents
-- Built using Streamlit + LLM
+**Features**
+- Ask questions about PDF documents.
+- Retrieve relevant document information.
+- Generate contextual AI responses.
+
+**Technology:** Python · Streamlit · RAG · LLMs · Groq API
+
+[GitHub Repository](https://github.com/ujjwalkr7449/rag-document-chatbot) | [Live Demo](https://documentsanalyers.streamlit.app/)
 
 ---
 
-## 📊 GitHub Stats
+### 02. AI-SnapShort — AI Study Notes Assistant
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ujjwalkr7449&show_icons=true&theme=radical" />
+<!-- Replace with your actual project screenshot -->
+<!-- ![AI SnapShort](screenshots/ai-snapshort.png) -->
+
+An AI-powered study assistant designed to help users work with learning materials.
+
+**Problem:** Organizing study content and extracting useful information can be challenging.
+
+**Solution:** Developed an AI-based study assistant focused on making learning content easier to work with.
+
+**Technology:** AI · RAG · LLMs
+
+[GitHub Repository](https://github.com/ujjwalkr7449/image_rag) | [Live Demo](https://snapstudy-frontend-ujjwal7449.vercel.app/)
+
+---
+
+### 03. AI-Powered E-Commerce Platform
+
+<!-- Replace with your actual project screenshot -->
+<!-- ![AI E-Commerce](screenshots/ai-ecommerce.png) -->
+
+An e-commerce project exploring the integration of AI-powered shopping experiences.
+
+**Focus**
+- Full-stack application development.
+- AI integration into shopping experiences.
+
+**Technology:** Full Stack Development · AI
+
+[GitHub Repository](https://github.com/ujjwalkr7449/ira-ai-stylist)
+
+---
+
+### 04. Aushadi Veda — Virtual Herbal Garden
+
+<!-- Replace with your actual project screenshot -->
+<!-- ![Aushadi Veda](screenshots/aushadi-veda.png) -->
+
+A digital platform focused on presenting herbal plants and herbal knowledge.
+
+**Focus**
+- Interactive web experience.
+- Digital presentation of herbal information.
+
+**Technology:** Web Development
+
+[GitHub Repository](https://github.com/ujjwalkr7449/Aushadi_veda) | [Live Demo](https://aushadiveda.netlify.app/)
+
+---
+
+## Experience
+
+### tnpLab
+**Software Development**
+
+Currently working at tnpLab.
+
+### Yuga Yatra Retail
+**Professional Experience**
+
+Professional experience at Yuga Yatra Retail.
+
+---
+
+## Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js&theme=light" />
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind&theme=light" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=light" />
+</p>
+
+### AI Engineering
+
+- Generative AI
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- LangChain
+- Prompt Engineering
+- AI Application Development
+
+### Database & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,streamlit&theme=light" />
 </p>
 
 ---
 
-## 🔥 Streak Stats
+## Engineering Mindset
+
+```text
+01. Understand the problem
+02. Design the architecture
+03. Write clean and modular code
+04. Test and debug
+05. Improve and maintain
+```
+
+I believe good software should be:
+
+- Maintainable
+- Modular
+- Reliable
+- Scalable
+- User-focused
+
+---
+
+## GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ujjwalkr7449&theme=radical" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ujjwalkr7449&show_icons=true&theme=default&hide_border=true&title_color=111111&icon_color=111111&text_color=444444" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=ujjwalkr7449&theme=default&hide_border=true&ring=111111&fire=111111&currStreakLabel=111111" />
+</p>
+
+<p align="center">
+  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwalkr7449&layout=compact&theme=default&hide_border=true&title_color=111111&text_color=444444" />
 </p>
 
 ---
 
-## 📈 Top Languages
+## Contact
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwalkr7449&layout=compact&theme=radical" />
+I'm interested in connecting with software developers, AI engineers and people building meaningful technology.
+
+<p>
+  <a href="mailto:ujjwalkr7449@gmail.com">
+    <img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/ujjwalkr7449">
+    <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/ujjwalllkumar/">
+    <img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-## 📫 Connect With Me
-- 💼 LinkedIn: ujjwalllkumar
-- 📧 Email: ujjwalkr7449@gmail.com
+<p align="center">
+  <b>Software Engineering × Artificial Intelligence</b>
+  <br/>
+  Building practical solutions to real-world problems.
+</p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=111111" />
+</p>
 
-⭐ *"Building AI that solves real-world problems"* ⭐
+<p align="center">
+  <sub>Thanks for visiting my profile.</sub>
+</p>
