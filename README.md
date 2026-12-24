@@ -165,7 +165,7 @@ I value readable code, modular design, maintainability, thoughtful problem-solvi
 ## GitHub Contribution Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/16a34a/ujjwalkr7449" alt="GitHub contribution calendar for Ujjwal Kumar" width="100%" />
+  <img src="https://ghchart.rshah.org/16a34a/ujjwalkr7449?bg=0d1117" alt="GitHub contribution calendar for Ujjwal Kumar" width="100%" />
 </p>
 
 <p align="center">
