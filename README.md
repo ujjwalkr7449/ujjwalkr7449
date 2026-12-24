@@ -1,21 +1,3 @@
-<table>
-  <tr>
-    <td width="170" align="center" valign="middle">
-      <img src="https://avatars.githubusercontent.com/u/111566155?v=4" width="140" alt="Ujjwal Kumar" />
-    </td>
-    <td valign="middle">
-      <h2>Ujjwal Kumar</h2>
-      <h3>Full Stack Developer &amp; AI Engineer</h3>
-      <p>I build web applications and LLM-powered features with React, FastAPI and LangChain.</p>
-      <p>
-        <a href="#projects">View Projects</a> ·
-        <a href="#contact">Contact</a> ·
-        <a href="https://github.com/ujjwalkr7449">GitHub</a>
-      </p>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&amp;size=18&amp;duration=2800&amp;pause=900&amp;color=DC2626&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=48&amp;lines=AI+Engineer;Software+Developer;Building+LLM-powered+applications;React+%7C+FastAPI+%7C+LangChain" alt="Animated introduction" />
 </p>
