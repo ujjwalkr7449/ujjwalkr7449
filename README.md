@@ -1,32 +1,31 @@
 # Ujjwal Kumar
 
-### Full Stack Developer | AI Engineer
+<table>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <img src="https://avatars.githubusercontent.com/u/111566155?v=4" width="150" alt="Ujjwal Kumar profile picture" />
+    </td>
+    <td valign="middle">
+      <h3>Full Stack Developer | AI Engineer</h3>
+      <p>I build web applications and LLM-powered features with React, FastAPI and Python.</p>
+      <p>
+        <a href="https://github.com/ujjwalkr7449">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/ujjwalllkumar/">LinkedIn</a> ·
+        <a href="mailto:ujjwalkr7449@gmail.com">Email</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=111111&center=true&vCenter=true&width=700&lines=Full+Stack+Software+Developer;Building+AI+Powered+Applications;Working+with+LLMs+%26+RAG;Engineering+Practical+Software+Solutions" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=111111&center=true&vCenter=true&width=700&lines=Full+Stack+Software+Developer;Building+AI+Powered+Applications;Working+with+LLMs+%26+RAG;Engineering+Practical+Software+Solutions" />
 </p>
 
 <p align="center">
-  <b>Building reliable software and intelligent AI-powered applications.</b>
-</p>
-
-<p align="center">
-  <a href="#projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#experience">Experience</a> &nbsp;·&nbsp;
-  <a href="#technical-skills">Skills</a> &nbsp;·&nbsp;
+  <a href="#projects">Projects</a> ·
+  <a href="#experience">Experience</a> ·
+  <a href="#technical-skills">Skills</a> ·
   <a href="#contact">Contact</a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ujjwalkr7449">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/ujjwalllkumar/">
-    <img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:ujjwalkr7449@gmail.com">
-    <img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
 </p>
 
 ---
