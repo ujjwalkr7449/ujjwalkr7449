@@ -1,49 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150">
-  <rect width="900" height="150" rx="12" fill="#ffffff"/>
-  <g fill="none" stroke="#111111" stroke-width="1.2" opacity=".16">
-    <path d="M25 110 H875"/>
-    <path d="M25 38 H875"/>
-    <path d="M150 18 V132 M450 18 V132 M750 18 V132"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190">
+  <rect width="1000" height="190" rx="14" fill="#ffffff"/>
+  <g stroke="#111111" stroke-width="1" opacity=".10">
+    <path d="M28 145H972M28 42H972"/>
+    <path d="M170 20V170M500 20V170M830 20V170"/>
   </g>
-  <g font-family="monospace" font-size="11" fill="#333333" letter-spacing="2">
-    <text x="38" y="27">SOFTWARE ENGINEERING</text>
-    <text x="862" y="27" text-anchor="end">AI SYSTEMS</text>
+  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+    <text x="500" y="72" font-size="13" font-weight="700" letter-spacing="4" fill="#6B7280">BUILDING SOFTWARE. ENGINEERING INTELLIGENCE.</text>
+    <text x="500" y="119" font-size="34" font-weight="800" letter-spacing="1.5" fill="#111111">AI ENGINEER</text>
+    <text x="500" y="153" font-size="25" font-weight="700" letter-spacing="1" fill="#DC2626">SOFTWARE DEVELOPER</text>
   </g>
-  <g fill="#111111">
-    <circle cx="130" cy="76" r="4">
-      <animate attributeName="cy" values="76;62;76" dur="3.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="305" cy="90" r="3">
-      <animate attributeName="cy" values="90;105;90" dur="4.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="585" cy="64" r="5">
-      <animate attributeName="cy" values="64;49;64" dur="4.1s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="770" cy="91" r="3.5">
-      <animate attributeName="cy" values="91;76;91" dur="3.5s" repeatCount="indefinite"/>
-    </circle>
+  <g fill="#DC2626">
+    <circle cx="105" cy="82" r="5"><animate attributeName="cy" values="82;66;82" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="895" cy="118" r="5"><animate attributeName="cy" values="118;101;118" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="250" cy="155" r="3.5"><animate attributeName="cy" values="155;142;155" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="750" cy="55" r="3.5"><animate attributeName="cy" values="55;69;55" dur="3.9s" repeatCount="indefinite"/></circle>
   </g>
-  <g fill="none" stroke="#111111" stroke-width="1.5">
-    <rect x="205" y="51" width="42" height="42" rx="8">
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="4s" repeatCount="indefinite"/>
-    </rect>
-    <path d="M218 64 L230 72 L218 80 M234 82 H241">
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="4s" repeatCount="indefinite"/>
+  <g fill="none" stroke="#DC2626" stroke-width="1.6" opacity=".8">
+    <path d="M105 82L170 42L250 155M895 118L830 42L750 55" stroke-dasharray="4 6">
+      <animate attributeName="stroke-dashoffset" values="0;-40" dur="5s" repeatCount="indefinite"/>
     </path>
-    <rect x="650" y="50" width="44" height="44" rx="22">
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="4.8s" repeatCount="indefinite"/>
+    <rect x="55" y="62" width="30" height="30" rx="7">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" repeatCount="indefinite"/>
     </rect>
-    <path d="M662 72 H682 M672 62 V82">
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="4.8s" repeatCount="indefinite"/>
+    <path d="M64 72L76 82L64 92">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="945" cy="78" r="17">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M937 78H953M945 70V86">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="4.5s" repeatCount="indefinite"/>
     </path>
   </g>
-  <g font-family="monospace" font-size="12" fill="#111111">
-    <text x="270" y="78">BUILD</text>
-    <text x="470" y="78">DESIGN</text>
-    <text x="710" y="125">DEPLOY</text>
-  </g>
-  <g stroke="#111111" stroke-width="1" fill="none" opacity=".65">
-    <path d="M130 76 L205 72 L305 90 L450 75 L585 64 L672 72 L770 91"/>
-    <path d="M130 76 L130 110 M305 90 L305 110 M585 64 L585 110 M770 91 L770 110" stroke-dasharray="3 5"/>
-  </g>
+  <rect x="365" y="169" width="270" height="3" rx="2" fill="#E5E7EB"/>
+  <rect x="365" y="169" width="270" height="3" rx="2" fill="#DC2626">
+    <animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/>
+  </rect>
 </svg>
