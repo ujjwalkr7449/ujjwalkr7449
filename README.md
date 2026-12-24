@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&amp;size=18&amp;duration=2800&amp;pause=900&amp;color=DC2626&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=48&amp;lines=AI+Engineer;Software+Developer;Building+LLM-powered+applications;React+%7C+FastAPI+%7C+LangChain" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&amp;size=18&amp;duration=2800&amp;pause=900&amp;color=16A34A&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=48&amp;lines=AI+Engineer;Software+Developer;Building+LLM-powered+applications;React+%7C+FastAPI+%7C+LangChain" alt="Animated introduction" />
 </p>
 
 <p align="center">
@@ -123,7 +123,7 @@ Database technologies can be added here once confirmed.
 Git · GitHub · Streamlit · Groq API
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,react,fastapi,html,css,tailwind,git,github,vscode&amp;theme=light" alt="Development technologies and tools" />
+  <img src="https://skillicons.dev/icons?i=python,js,react,fastapi,html,css,tailwind,git,github,vscode&amp;theme=dark" alt="Development technologies and tools" />
 </p>
 
 ---
@@ -141,11 +141,7 @@ I value readable code, modular design, maintainability, thoughtful problem-solvi
 ## GitHub Contribution Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ujjwalkr7449/ujjwalkr7449/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ujjwalkr7449/ujjwalkr7449/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/ujjwalkr7449/ujjwalkr7449/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution calendar with dark background and green activity squares" width="100%" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/ujjwalkr7449/ujjwalkr7449/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution activity with a dark background and green contribution snake" width="100%" />
 </p>
 
 ---
@@ -153,12 +149,12 @@ I value readable code, modular design, maintainability, thoughtful problem-solvi
 ## GitHub Activity
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ujjwalkr7449&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;title_color=DC2626&amp;icon_color=DC2626&amp;text_color=444444" alt="GitHub statistics" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=ujjwalkr7449&amp;theme=default&amp;hide_border=true&amp;ring=DC2626&amp;fire=DC2626&amp;currStreakLabel=DC2626" alt="GitHub contribution streak" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ujjwalkr7449&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;title_color=16A34A&amp;icon_color=16A34A&amp;text_color=C9D1D9" alt="GitHub statistics" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=ujjwalkr7449&amp;theme=dark&amp;hide_border=true&amp;ring=16A34A&amp;fire=16A34A&amp;currStreakLabel=16A34A" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwalkr7449&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;title_color=DC2626&amp;text_color=444444" alt="Most used programming languages" />
+  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ujjwalkr7449&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;title_color=16A34A&amp;text_color=C9D1D9" alt="Most used programming languages" />
 </p>
 
 ---
