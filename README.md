@@ -141,7 +141,7 @@ I value readable code, modular design, maintainability, thoughtful problem-solvi
 ## GitHub Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjwalkr7449&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=16a34a&amp;point=22c55e&amp;area=true&amp;area_color=14532d&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="GitHub contribution consistency graph with dark background and green activity" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ujjwalkr7449&amp;theme=dark&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=16A34A&amp;fire=16A34A&amp;currStreakNum=F0F6FC&amp;sideNums=C9D1D9&amp;currStreakLabel=16A34A&amp;sideLabels=8B949E&amp;dates=8B949E&amp;hide_border=true" alt="GitHub contribution consistency and streak statistics on a dark background" width="100%" />
 </p>
 
 ---
