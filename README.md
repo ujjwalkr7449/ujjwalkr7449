@@ -180,6 +180,18 @@ I value readable code, modular design, maintainability, thoughtful problem-solvi
 
 ---
 
+## GitHub Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ujjwalkr7449&amp;bg_color=ffffff&amp;color=166534&amp;line=16a34a&amp;point=15803d&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ujjwalkr7449/ujjwalkr7449/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
+</p>
+
+---
+
 ## GitHub Activity
 
 <p align="center">
