@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td width="190" align="center" valign="middle">
-      <img src="https://avatars.githubusercontent.com/u/111566155?v=4" width="150" alt="Ujjwal Kumar profile picture" />
+      <img src="https://avatars.githubusercontent.com/u/111566155?v=4" width="150" height="150" alt="Ujjwal Kumar profile picture" style="border-radius:50%; object-fit:cover;" />
     </td>
     <td valign="middle">
       <h3>Full Stack Developer | AI Engineer</h3>
