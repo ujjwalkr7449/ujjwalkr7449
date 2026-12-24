@@ -1,20 +1,4 @@
-<p align="left">
-  <img align="left" src="https://avatars.githubusercontent.com/u/111566155?v=4" width="145" height="145" alt="Ujjwal Kumar profile picture" />
-</p>
 
-<h3><strong>Ujjwal Kumar</strong></h3>
-
-### Full Stack Developer & AI Engineer
-
-I build web apps and LLM-powered features with React, FastAPI and LangChain.
-
-[View Projects](#projects) · [Contact](#contact) · [GitHub](https://github.com/ujjwalkr7449)
-
-<br clear="left"/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=4F46E5&center=true&vCenter=true&width=680&height=48&lines=Full+Stack+Developer;AI+%26+GenAI+Engineer;Building+LLM-powered+applications;React+%7C+FastAPI+%7C+LangChain;Designing+software+that+solves+real+problems" alt="Animated introduction" />
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ujjwalkr7449/ujjwalkr7449/main/assets/engineering-motion.svg" alt="Floating software engineering animation" width="100%" />
