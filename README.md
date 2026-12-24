@@ -48,11 +48,15 @@ My approach to engineering is simple: understand the problem, design a maintaina
 
 ## Projects
 
-Selected projects across AI engineering and full-stack development.
+Selected projects across AI engineering and full-stack development. Each project includes a repository preview and direct links to its source code or live demo.
 
 ### AI PDF Chatbot — RAG Document Assistant
 
-<p align="center"><i>Project screenshot placeholder — add your screenshot at assets/images/pdf-chatbot.png.</i></p>
+<p align="center">
+  <a href="https://github.com/ujjwalkr7449/rag-document-chatbot">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ujjwalkr7449&amp;repo=rag-document-chatbot&amp;theme=default&amp;hide_border=true&amp;title_color=DC2626&amp;icon_color=DC2626" alt="AI PDF Chatbot repository card" />
+  </a>
+</p>
 
 An AI document assistant that lets users ask questions about PDF documents and receive contextual answers.
 
@@ -61,7 +65,7 @@ An AI document assistant that lets users ask questions about PDF documents and r
 - **Tech stack:** Python · Streamlit · RAG · LLMs
 
 <p align="center">
-  <a href="https://github.com/ujjwalkr7449/rag-document-chatbot">View Source Code</a> ·
+  <a href="https://github.com/ujjwalkr7449/rag-document-chatbot">Repository</a> ·
   <a href="https://documentsanalyers.streamlit.app/">Live Demo</a>
 </p>
 
@@ -69,7 +73,11 @@ An AI document assistant that lets users ask questions about PDF documents and r
 
 ### AI-SnapShort — AI Study Notes Assistant
 
-<p align="center"><i>Project screenshot placeholder — add your screenshot at assets/images/ai-snapshort.png.</i></p>
+<p align="center">
+  <a href="https://github.com/ujjwalkr7449/image_rag">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ujjwalkr7449&amp;repo=image_rag&amp;theme=default&amp;hide_border=true&amp;title_color=DC2626&amp;icon_color=DC2626" alt="AI-SnapShort repository card" />
+  </a>
+</p>
 
 An AI study assistant designed to help users work with learning content and study materials.
 
@@ -78,7 +86,7 @@ An AI study assistant designed to help users work with learning content and stud
 - **Tech stack:** AI · RAG · LLMs
 
 <p align="center">
-  <a href="https://github.com/ujjwalkr7449/image_rag">View Source Code</a> ·
+  <a href="https://github.com/ujjwalkr7449/image_rag">Repository</a> ·
   <a href="https://snapstudy-frontend-ujjwal7449.vercel.app/">Live Demo</a>
 </p>
 
@@ -86,28 +94,38 @@ An AI study assistant designed to help users work with learning content and stud
 
 ### AI-Powered E-Commerce Platform
 
-<p align="center"><i>Project screenshot placeholder — add your screenshot at assets/images/ai-ecommerce.png.</i></p>
+<p align="center">
+  <a href="https://github.com/ujjwalkr7449/ira-ai-stylist">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ujjwalkr7449&amp;repo=ira-ai-stylist&amp;theme=default&amp;hide_border=true&amp;title_color=DC2626&amp;icon_color=DC2626" alt="AI-powered E-Commerce repository card" />
+  </a>
+</p>
 
 An e-commerce project exploring AI-powered shopping experiences.
 
 - **Focus:** Full-stack application development and AI integration.
+- **Tech stack:** Full-stack development · AI
 
 <p align="center">
-  <a href="https://github.com/ujjwalkr7449/ira-ai-stylist">View Source Code</a>
+  <a href="https://github.com/ujjwalkr7449/ira-ai-stylist">Repository</a>
 </p>
 
 ---
 
 ### Virtual Herbal Garden — Aushadi Veda
 
-<p align="center"><i>Project screenshot placeholder — add your screenshot at assets/images/aushadi-veda.png.</i></p>
+<p align="center">
+  <a href="https://github.com/ujjwalkr7449/Aushadi_veda">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ujjwalkr7449&amp;repo=Aushadi_veda&amp;theme=default&amp;hide_border=true&amp;title_color=DC2626&amp;icon_color=DC2626" alt="Aushadi Veda repository card" />
+  </a>
+</p>
 
 A digital platform presenting herbal plants and herbal knowledge through a web experience.
 
 - **Focus:** Interactive web development and digital presentation of herbal information.
+- **Tech stack:** Web development
 
 <p align="center">
-  <a href="https://github.com/ujjwalkr7449/Aushadi_veda">View Source Code</a> ·
+  <a href="https://github.com/ujjwalkr7449/Aushadi_veda">Repository</a> ·
   <a href="https://aushadiveda.netlify.app/">Live Demo</a>
 </p>
 
