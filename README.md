@@ -141,7 +141,7 @@ I value readable code, modular design, maintainability, thoughtful problem-solvi
 ## GitHub Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ujjwalkr7449&amp;theme=dark&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=16A34A&amp;fire=16A34A&amp;currStreakNum=F0F6FC&amp;sideNums=C9D1D9&amp;currStreakLabel=16A34A&amp;sideLabels=8B949E&amp;dates=8B949E&amp;hide_border=true" alt="GitHub contribution consistency and streak statistics on a dark background" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ujjwalkr7449&amp;theme=github_dark" alt="GitHub contribution calendar and activity summary for Ujjwal Kumar in dark theme" width="100%" />
 </p>
 
 ---
